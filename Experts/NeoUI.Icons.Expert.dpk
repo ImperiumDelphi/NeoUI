@@ -1,0 +1,14 @@
+﻿package NeoUI.Icons.Expert;
+
+{$R *.res}
+{$DESCRIPTION 'Obsoleto: instale apenas NeoUIFMX (Install/NeoUIFMX.dpk)'}
+{$DESIGNONLY}
+{$IMPLICITBUILD OFF}
+
+{ Mantido só para projetos que ainda referenciam este .dproj.
+  Não contém código — evita instalação duplicada e registro OTA em dobro. }
+
+requires
+  NeoUIFMX;
+
+end.

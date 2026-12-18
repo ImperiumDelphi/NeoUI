@@ -1,0 +1,26 @@
+object NeoSelectIconName: TNeoSelectIconName
+  Left = 0
+  Top = 0
+  BorderStyle = Single
+  Caption = 'Select Icon'
+  ClientHeight = 768
+  ClientWidth = 1024
+  Fill.Kind = Gradient
+  Fill.Gradient.Points = <
+    item
+      Color = xFFF0E6FF
+      Offset = 0.000000000000000000
+    end
+    item
+      Color = xFEE1F5FF
+      Offset = 1.000000000000000000
+    end>
+  Fill.Gradient.StopPosition.X = 1.000000000000000000
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+end

@@ -1,0 +1,61 @@
+# Delphi / RAD Studio build outputs & binaries
+*.dcu
+*.bpl
+*.dcp
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+*.obj
+*.map
+*.rsm
+*.drc
+*.tds
+*.apk
+*.aab
+*.ipa
+*.dex
+*.class
+
+# Delphi IDE & user-specific files
+*.local
+*.identcache
+*.stat
+*.tvsconfig
+*.dsk
+*.cfg
+*.dof
+*.ddp
+*.~*
+__history/
+__recovery/
+__astcache/
+
+# Platform build directories
+Win32/
+Win64/
+Win64x/
+WinARM64EC/
+Android/
+Android64/
+iOSDevice64/
+iOSSimARM64/
+OSX64/
+OSXARM64/
+Linux64/
+Debug/
+Release/
+dcu/
+
+# Internal / local tooling & marketing assets
+.cursor/
+.vscode/
+BACKLOG_MELHORIAS.md
+Images/LinkedIn_Kit/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,86 @@
+package NeoUIFMX;
+
+{$R *.res}
+{$R 'NeoUI.Icons.res'}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$IMPLICITBUILD ON}
+
+requires
+  rtl,
+  vcl,
+  fmx,
+  designide,
+  Skia.Package.RTL,
+  Skia.Package.FMX,
+  dbrtl;
+
+contains
+  NeoUI.MainFormIconEditor in 'NeoUI.MainFormIconEditor.pas',
+  NeoUI.Logs in '..\Source\NeoUI.Logs.pas',
+  FMX.NeoUIRegister in 'FMX.NeoUIRegister.pas',
+  NeoUI.CoreIcon in '..\Source\NeoUI.CoreIcon.pas',
+  NeoUI.MapCoordenate in '..\Source\NeoUI.MapCoordenate.pas',
+  NeoUI.Assets in '..\Source\NeoUI.Assets.pas',
+  NeoUI.CoreIcon.Wizard in '..\Source\NeoUI.CoreIcon.Wizard.pas',
+  NeoUI.IDE.UninstallLog in '..\Experts\NeoUI.IDE.UninstallLog.pas',
+  NeoUI.IDE.Expert in '..\Experts\NeoUI.IDE.Expert.pas',
+  NeoUI.IDE.ProjectIcons in '..\Experts\NeoUI.IDE.ProjectIcons.pas',
+  NeoUI.IDE.IconDSL in '..\Experts\NeoUI.IDE.IconDSL.pas',
+  NeoUI.IDE.IconCompletionPopup in '..\Experts\NeoUI.IDE.IconCompletionPopup.pas',
+  NeoUI.IDE.IconCodeInsight in '..\Experts\NeoUI.IDE.IconCodeInsight.pas',
+  NeoUI.IDE.ColorDSL in '..\Experts\NeoUI.IDE.ColorDSL.pas',
+  NeoUI.IDE.ColorCodeInsight in '..\Experts\NeoUI.IDE.ColorCodeInsight.pas',
+  NeoUI.LangSnippet in '..\Source\NeoUI.LangSnippet.pas',
+  NeoUI.LangRows in '..\Source\NeoUI.LangRows.pas',
+  NeoUI.Font.Wizard in '..\Source\NeoUI.Font.Wizard.pas',
+  NeoUI.IDE.FontExpert in '..\Experts\NeoUI.IDE.FontExpert.pas',
+  NeoUI.Text.Wizard in '..\Source\NeoUI.Text.Wizard.pas',
+  NeoUI.IDE.TextExpert in '..\Experts\NeoUI.IDE.TextExpert.pas',
+  NeoUI.Metrics.Wizard in '..\Source\NeoUI.Metrics.Wizard.pas',
+  NeoUI.Dialog.Wizard in '..\Source\NeoUI.Dialog.Wizard.pas',
+  NeoUI.IDE.Span in '..\Experts\NeoUI.IDE.Span.pas',
+  NeoUI.IDE.MetricsExpert in '..\Experts\NeoUI.IDE.MetricsExpert.pas',
+  NeoUI.IDE.DialogExpert in '..\Experts\NeoUI.IDE.DialogExpert.pas',
+  NeoUI.Icons.Names in '..\Experts\NeoUI.Icons.Names.pas',
+  NeoUI.IDE.Shutdown in '..\Experts\NeoUI.IDE.Shutdown.pas',
+  NeoUI.IDE.Frame in '..\Experts\NeoUI.IDE.Frame.pas',
+  NeoUI.SplashFrame in '..\Source\NeoUI.SplashFrame.pas',
+  NeoUI.SplashFrame.IDE in '..\Source\NeoUI.SplashFrame.IDE.pas',
+  NeoUI.LoginFrame in '..\Source\NeoUI.LoginFrame.pas',
+  NeoUI.LoginFrame.IDE in '..\Source\NeoUI.LoginFrame.IDE.pas',
+  NeoUI.IDE.FrameDSL in '..\Experts\NeoUI.IDE.FrameDSL.pas',
+  NeoUI.IDE.ProjectFrames in '..\Experts\NeoUI.IDE.ProjectFrames.pas',
+  NeoUI.IDE.FrameCodeInsight in '..\Experts\NeoUI.IDE.FrameCodeInsight.pas',
+  NeoUI.IDE.FrameCompletionPopup in '..\Experts\NeoUI.IDE.FrameCompletionPopup.pas',
+  NeoUI.IDE.WidgetDSL in '..\Experts\NeoUI.IDE.WidgetDSL.pas',
+  NeoUI.IDE.ProjectWidgets in '..\Experts\NeoUI.IDE.ProjectWidgets.pas',
+  NeoUI.IDE.WidgetCodeInsight in '..\Experts\NeoUI.IDE.WidgetCodeInsight.pas',
+  NeoUI.IDE.ProjectImages in '..\Experts\NeoUI.IDE.ProjectImages.pas',
+  NeoUI.IDE.ImageDSL in '..\Experts\NeoUI.IDE.ImageDSL.pas',
+  NeoUI.IDE.ImageCompletionPopup in '..\Experts\NeoUI.IDE.ImageCompletionPopup.pas',
+  NeoUI.IDE.ImageCodeInsight in '..\Experts\NeoUI.IDE.ImageCodeInsight.pas';
+
+end.
